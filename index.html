@@ -26,104 +26,13 @@
     <link rel="stylesheet" href="css/style.css">
 
      <link rel="stylesheet" href="styles.css">
-	 </head>
+     <link rel="stylesheet" href="css/portfolio-refresh.css">
+<style>.about-mf .box-shadow-full{padding-top:4rem;padding-bottom:4rem}.about-mf .about-img{margin-bottom:2rem}.about-mf .about-img img{margin-left:10px}.skill-mf .progress{margin:.5rem 0 1.2rem;border-radius:0;height:.7rem}.skill-mf .progress .progress-bar{height:.7rem;background-color:#a0d340}.zoom-effect{overflow:hidden;transition:transform .3s ease-out}.zoom-effect:hover{transform:scale(1.1)}</style>
+</head>
 	
-<script src="script.js"></script>
-</body>
 
 
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #a0d340;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
-</style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
 	<nav id="navbar">
 		<div id="time"></div>
 		<div id="day"></div>
@@ -132,18 +41,18 @@
 	  
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
 	    <div class="container">
-	      <a class="navbar-brand" href="index.html">【 ＭＡＮＩＳＨ ＲＡＪＤＯＯＴ 】</a>
+	      <a class="navbar-brand" href="index.html">MR<span class="brand-dot">.</span> <small>MANISH RAJDOOT</small></a>
 	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
 	        <span class="oi oi-menu"></span> Menu
 	      </button>
 
 	      <div class="collapse navbar-collapse" id="ftco-nav">
 	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Ⓗⓞⓜⓔ</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>Ⓐⓑⓞⓤⓣ</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Ⓡⓔⓢⓤⓜⓔ</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Ⓟⓡⓞⓙⓔⓒⓣⓢ</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Ⓒⓞⓝⓣⓐⓒⓣ</span></a></li>
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Journey</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
 	        </ul>
 	      </div>
 	    </div>
@@ -159,53 +68,17 @@
 	          	</div>
 		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
 		          	<div class="text">
-		          		<span class="subheading">ℍ𝔼𝕃𝕃𝕆!</span>
-			            <h1 class="mb-4 mt-3">𝕀'𝕞 <span>𝕄𝔸ℕ𝕀𝕊ℍ ℝ𝔸𝕁𝔻𝕆𝕆𝕋</span></h1>
+						<span class="subheading">HELLO, I’M</span>
+			            <h1 class="mb-4 mt-3">I’m <span>Manish<br>Rajdoot<span class="hero-period">.</span></span></h1>
 
 						<!-- Element to contain animated typing -->
 						<span id="typing-animation"></span>
 
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'D̷e̷v̷e̷l̷o̷p̷e̷r̷   ',
-						'Y̷o̷u̷T̷u̷b̷e̷r̷  ',
-						'S̷t̷a̷t̷i̷s̷t̷i̷c̷i̷a̷n̷   ',
-						'D̷e̷v̷e̷l̷o̷p̷e̷r̷   ',
-						'Y̷o̷u̷T̷u̷b̷e̷r̷  ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>𝐃𝐚𝐭𝐚 𝐀𝐧𝐚𝐥𝐲𝐬𝐭</h2>
+						<br><br>
+			            <h2>Turning data into better decisions.</h2>
 						<!-- <br> -->
-			            <p><a href="https://www.youtube.com/@" class="btn btn-primary py-3 px-4">Y̴o̴u̴T̴u̴b̴e̴</a> 
-							<a href="https://github.com/manishrajdoot" class="btn btn-white btn-outline-white py-3 px-4">M̴y̴ w̴o̴r̴k̴s̴</a></p>
+			            <p><a href="#project-section" class="btn btn-primary py-3 px-4">Explore my work ↗</a>
+							<a href="https://github.com/manishrajdoot" class="btn btn-white btn-outline-white py-3 px-4">GitHub ↗</a></p>
 		            </div>
 		          </div>
 	        	</div>
@@ -226,47 +99,47 @@
 								<div class="row">
 									<div class="col-sm-6 col-md-5">
 									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
+										<img src="images/bg_1.png" class="img-fluid rounded b-shadow-a" alt="Portrait of Manish Rajdoot">
 									  </div>
 									</div>
 									<!-- Details next to profile image -->
 									<div class="col-sm-6 col-md-7">
 									  <div class="about-info">
-										<p><span class="title-s">N̴a̴m̴e̴: </span> <span>M̴A̴N̴I̴S̴H̴ R̴A̴J̴D̴O̴O̴T̴</span></p>
-										<p><span class="title-s">J̴o̴b̴ R̴o̴l̴e̴: </span> <span>D̴a̴t̴a̴ A̴n̴a̴l̴y̴s̴t̴</span></p>
-										<p><span class="title-s">E̴x̴p̴e̴r̴i̴e̴n̴c̴e̴: </span> <span>6̴ M̴o̴n̴t̴h̴s̴</span></p>
-										<p><span class="title-s">A̴d̴d̴r̴e̴s̴s̴: </span> <span>J̴a̴i̴p̴u̴r̴,̴ I̴n̴d̴i̴a̴</span></p>
+										<p><span class="title-s">Name: </span> <span>Manish Rajdoot</span></p>
+										<p><span class="title-s">Focus: </span> <span>Data Analyst</span></p>
+										<p><span class="title-s">Experience: </span> <span>Analytics &amp; Python</span></p>
+										<p><span class="title-s">Based in: </span> <span>Jaipur, India</span></p>
 									  </div>
 									</div>
 								  </div>
 
 								<div class="skill-mf">
 									<p class="title-s">Skills</p>
-									<span>SQL</span> <span class="pull-right">85%</span>
+									<span>SQL</span> <span class="pull-right">Advanced</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
 											aria-valuemax="100"></div>
 									</div>
 									
-									<span>Python</span> <span class="pull-right">87%</span>
+									<span>Python</span> <span class="pull-right">Advanced</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
 											aria-valuemax="100"></div>
 									</div>
 									
-									<span>Data Visualization</span> <span class="pull-right">83%</span>
+									<span>Data Visualization</span> <span class="pull-right">Advanced</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
 											aria-valuemax="100"></div>
 									</div>
 									
-									<span>Statistical Analysis</span> <span class="pull-right">78%</span>
+									<span>Statistical Analysis</span> <span class="pull-right">Working knowledge</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
 											aria-valuemax="100"></div>
 									</div>
 									
-									<span>Machine Learning</span> <span class="pull-right">79%</span>
+									<span>Machine Learning</span> <span class="pull-right">Working knowledge</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
 											aria-valuemax="100"></div>
@@ -280,19 +153,16 @@
 						<div class="row justify-content-start pb-3">
 							<div class="col-md-12 heading-section ftco-animate">
 								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>With over 6 Months of comprehensive experience in the field of data science & analytics, accompanied by a bachelor's degree in Bachelor of Computer Application. 
-									Proficient in data analysis, statistical analysis, hypothesis testing, customer behaviour analysis, &amp; machine learning. 
-									Demonstrated success in leading impactful projects and providing effective mentorship.</p>
+								<h1 class="big">Curious</h1>
+								<h2 class="mb-4">I make data useful.</h2>
+								<p>I’m Manish, a data analyst and Python developer based in Jaipur. I enjoy turning raw information into clear insights, useful dashboards, and practical tools. My work brings together SQL, Python, visualization, and machine learning to make complex problems easier to understand.</p>
 								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Data Science &amp; Analytics</span></li>
+									<li class="d-flex"><span>Profile:</span> <span>Data Analytics &amp; Python</span></li>
 									<li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li>
 									<li class="d-flex"><span>Education:</span> <span>Bachelor of Computer Application</span></li>
 									<li class="d-flex"><span>Language:</span> <span>English, Hindi</span></li>
 									<li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp; Tableau</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>Cloud, PySpark, Excel, Git, JIRA, Google Analytics &amp; SEO</span></li>
+									<li class="d-flex"><span>Other Skills:</span> <span>Excel, Git, Cloud, Google Analytics &amp; SEO</span></li>
 									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography, Dancing</span></li>
 									
 								</ul>
@@ -303,8 +173,8 @@
 						<div class="counter-wrap ftco-animate d-flex mt-md-3">
 							<div class="text">
 								<p class="mb-4">
-									<span class="number" data-number="30">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
+									<span class="number" data-number="6">0</span> <span>+</span>
+									<span>&nbsp; Projects featured here</span>
 								</p>
 								<p><a href="https://www.linkedin.com/in/manishrajdoot1/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
 							</div>
@@ -322,9 +192,9 @@
     	<div class="container">
     		<div class="row justify-content-center pb-5">
           <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Seasoned Data Analyst with 6 Months of experience driving business strategies through data-driven insights. Proven expertise in data science, statistical analysis, machine learning algorithms and project management.</p>
+          	<h1 class="big big-2">Journey</h1>
+            <h2 class="mb-4">Experience &amp; education</h2>
+            <p>A growing foundation in analytics, programming, and turning questions into answers.</p>
           </div>
         </div>
 
@@ -399,7 +269,7 @@
 
     		<div class="row justify-content-center mt-5">
     			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    				<p><a href="https://drive.google.com/file/d/1QhN-qVmOAo5ivNBr-lcpkmEjh4is3dgr/view?usp=drive_link" target="_blank" rel="noreferrer" class="btn btn-primary py-4 px-5">View my CV</a></p>
     			</div>
     		</div>
     	</div>
@@ -409,93 +279,34 @@
 
     <section class="ftco-section" id="project-section">
       <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
-          </div>
+        <div class="row justify-content-center mb-5 pb-5"><div class="col-md-8 heading-section text-center ftco-animate"><h1 class="big big-2">Selected</h1><h2 class="mb-4">Projects with purpose</h2><p>A few things I’ve built, explored, and learned along the way.</p></div></div>
+        <div class="project-toolbar"><p><span class="project-count">05</span> PROJECTS <span class="toolbar-divider">/</span> SELECT A CATEGORY</p><div class="project-filters" role="group" aria-label="Filter projects"><button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button><button class="project-filter" type="button" data-filter="data" aria-pressed="false">Data</button><button class="project-filter" type="button" data-filter="web" aria-pressed="false">Web &amp; PWA</button></div></div>
+        <div class="row d-flex project-grid">
+          <div class="col-md-4 d-flex ftco-animate" data-category="data"><article class="blog-entry project-refresh"><a href="https://github.com/manishrajdoot/Retail_Data_Analysis-and_SQL_Integration" target="_blank" rel="noreferrer" class="block-20 zoom-effect" style="background-image:url('images/proj_1.jpg')" aria-label="Retail data analysis repository"></a><div class="text mt-3"><span class="project-kicker">SQL · PYTHON</span><h3 class="heading"><a href="https://github.com/manishrajdoot/Retail_Data_Analysis-and_SQL_Integration" target="_blank" rel="noreferrer">Retail data, made actionable ↗</a></h3><p>Cleaned retail order data, derived useful metrics, and integrated results with SQL Server for deeper analysis.</p><span class="project-index">01 / ANALYTICS</span></div></article></div>
+          <div class="col-md-4 d-flex ftco-animate" data-category="web"><article class="blog-entry project-refresh"><a href="https://github.com/manishrajdoot/TextCraft" target="_blank" rel="noreferrer" class="block-20 zoom-effect" style="background-image:url('images/proj_2.jpg')" aria-label="TextCraft repository"></a><div class="text mt-3"><span class="project-kicker">HTML · CSS · JAVASCRIPT</span><h3 class="heading"><a href="https://github.com/manishrajdoot/TextCraft" target="_blank" rel="noreferrer">TextCraft: style your words ↗</a></h3><p>A browser-based typography playground with font and color controls plus downloadable text art.</p><span class="project-index">02 / WEB TOOL</span></div></article></div>
+          <div class="col-md-4 d-flex ftco-animate" data-category="web"><article class="blog-entry project-refresh"><a href="https://github.com/manishrajdoot/Pareshaan" target="_blank" rel="noreferrer" class="block-20 zoom-effect" style="background-image:url('images/proj_3.jpg')" aria-label="Pareshaan repository"></a><div class="text mt-3"><span class="project-kicker">PWA · PRODUCTIVITY</span><h3 class="heading"><a href="https://github.com/manishrajdoot/Pareshaan" target="_blank" rel="noreferrer">Pareshaan: a calmer daily flow ↗</a></h3><p>An installable, offline-ready organizer for tasks, alarms, and reminders, with dark mode and thoughtful feedback.</p><span class="project-index">03 / PWA</span></div></article></div>
+          <div class="col-md-4 d-flex ftco-animate" data-category="web"><article class="blog-entry project-refresh"><a href="https://github.com/manishrajdoot/TaskVibe" target="_blank" rel="noreferrer" class="block-20 zoom-effect" style="background-image:url('images/proj_4.jpg')" aria-label="TaskVibe repository"></a><div class="text mt-3"><span class="project-kicker">JAVASCRIPT · PWA</span><h3 class="heading"><a href="https://github.com/manishrajdoot/TaskVibe" target="_blank" rel="noreferrer">TaskVibe: focus with a little rhythm ↗</a></h3><p>A tactile task manager with light and dark themes, scheduling, sound effects, and offline support.</p><span class="project-index">04 / PWA</span></div></article></div>
+          <div class="col-md-4 d-flex ftco-animate" data-category="web"><article class="blog-entry project-refresh"><a href="https://github.com/manishrajdoot/CertFolio" target="_blank" rel="noreferrer" class="block-20 zoom-effect" style="background-image:url('images/proj_5.jpg')" aria-label="CertFolio repository"></a><div class="text mt-3"><span class="project-kicker">WEB · PERSONAL BRAND</span><h3 class="heading"><a href="https://github.com/manishrajdoot/CertFolio" target="_blank" rel="noreferrer">CertFolio ↗</a></h3><p>A focused way to bring certifications and professional milestones together in one shareable place.</p><span class="project-index">05 / WEB APP</span></div></article></div>
+          <div class="col-md-4 d-flex ftco-animate project-more" data-category="more"><article class="blog-entry project-refresh github-feature"><div class="github-mark">&lt;/&gt;</div><div class="text mt-3"><span class="project-kicker">MORE IN THE WORKSHOP</span><h3 class="heading">Always making the next thing.</h3><p>From small web utilities to data projects, there’s more where these came from.</p><a class="btn btn-primary" href="https://github.com/manishrajdoot?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories ↗</a></div></article></div>
         </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/SQL_Music_Store_Analysis/blob/main/Music_Store_Query.sql" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/SQL_Music_Store_Analysis/blob/main/Music_Store_Query.sql">Olympic Games Data Analysis using Python,SQL and Power BI</a></h3>
-                <p>Olympic Games Data using advanced SQL queires to identify gaps and increase the business growth.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/rishabhnmishra/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb">Face Recognition System using Python, tkinter, MySQL</a></h3>
-                <p>Performed exploratory data analysis on diwali sales data using Python to improve the customer experience.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/rishabhnmishra/Madhav_Store_Analysis_PowerBI/blob/main/Madhav%20Store%20dashboard.jpg" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/Madhav_Store_Analysis_PowerBI/blob/main/Madhav%20Store%20dashboard.jpg">Power</a></h3>
-                <p>Designed a power bi dashboard for Madhav Store to track and analyze the online sales data acorss India.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main">Sales</a></h3>
-				  <p>Used multiple machine learning models to forecast sales (retail store) and performed time series analysis.</p>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb">Customer</a></h3>
-				  <p>Developed a ML model to give various recommendations of financial products &amp; services on target customer groups.</p>
-				</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
+      </div>
     </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
       <div class="container">
 		<div class="row d-md-flex align-items-center">
           <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
             <div class="block-18">
               <div class="text">
-                <strong class="number" data-number="10">0</strong>
-                <span>Achievements</span>
+                <strong class="number" data-number="3">0</strong>
+                <span>Core strengths</span>
               </div>
             </div>
           </div>
           <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
             <div class="block-18">
               <div class="text">
-                <strong class="number" data-number="22">0</strong>
-                <a href="https://manishrajdoot.github.io/projectsweb/" target="_blank"><span>Projects</span></a>
+                <strong class="number" data-number="5">0</strong>
+                <a href="https://github.com/manishrajdoot?tab=repositories" target="_blank" rel="noreferrer"><span>Featured projects</span></a>
               </div>
             </div>
           </div>
@@ -542,8 +353,8 @@
           		<div class="icon d-flex align-items-center justify-content-center">
           			<span class="icon-phone2"></span>
           		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://+919602631791">+91xxxxxxxxxx</a></p>
+          		<h3 class="mb-4">Quick hello</h3>
+	            <p><a href="mailto:manishrajdoot.1@gmail.com">Say hello ↗</a></p>
 	          </div>
           </div>
           <div class="col-md-6 col-lg-3 d-flex ftco-animate">
@@ -552,7 +363,7 @@
           			<span class="icon-paper-plane"></span>
           		</div>
           		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:manishrajdoot.1@gmail.com">conctact@domainname.com</a></p>
+	            <p><a href="mailto:manishrajdoot.1@gmail.com">manishrajdoot.1@gmail.com</a></p>
 	          </div>
           </div>
           <div class="col-md-6 col-lg-3 d-flex ftco-animate">
@@ -561,7 +372,7 @@
           			<span class="icon-globe"></span>
           		</div>
           		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1QhN-qVmOAo5ivNBr-lcpkmEjh4is3dgr/view?usp=drive_link">resumelink</a></p>
+	            <p><a href="https://drive.google.com/file/d/1QhN-qVmOAo5ivNBr-lcpkmEjh4is3dgr/view?usp=drive_link">View my resume ↗</a></p>
 	          </div>
           </div>
 
@@ -622,6 +433,7 @@
   <script src="js/scrollax.min.js"></script>
   
   <script src="js/main.js"></script>
+  <script src="js/portfolio-refresh.js"></script>
     
   </body>
 </html>
