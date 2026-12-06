@@ -5,10 +5,11 @@
 #home-section .ftco-animate{opacity:1!important;visibility:visible!important;animation:none!important;transform:none!important}
 #home-section.hero:after{content:"100.2.0  /  MANISH RAJDOOT"}
 #home-section.hero{height:min(900px,100svh);min-height:700px;padding-top:82px}
+#navbar{top:96px;right:max(24px,calc((100vw - 1200px)/2))}
 .v128-hero,.v128-hero>.slider-item{height:100%;min-height:0}
 .v128-hero .container{width:min(1240px,calc(100% - 96px));height:100%}
 .v128-hero .slider-text{display:block!important;height:100%;min-height:0;position:relative;transform:none!important}
-.v128-hero .one-forth{position:absolute!important;left:0;top:50%;z-index:3;width:58%!important;max-width:700px;min-height:0!important;padding:0!important;transform:translateY(-50%)!important;align-items:flex-start!important}
+.v128-hero .one-forth{position:absolute!important;left:0;top:15%;z-index:3;width:58%!important;max-width:700px;min-height:0!important;padding:0!important;transform:none!important;align-items:flex-start!important}
 .v128-hero .one-third{right:1%!important;bottom:0!important;top:auto!important;z-index:1;width:39%!important;height:min(78vh,720px)!important;min-height:0!important;opacity:1;transform:none!important;animation:none!important}
 .v128-hero .text{width:100%;max-width:700px;animation:none!important;transform:none!important;opacity:1!important}
 .v128-hero .subheading{flex-wrap:wrap;row-gap:8px}
@@ -17,6 +18,7 @@
 .v128-hero h1 br{display:block}
 .v128-hero h2{max-width:440px}
 .v128-hero #typing-animation{min-height:24px;animation:none!important}
+.v128-hero .text>br{display:none!important}
 .v128-hero #typing-animation:after{animation:v12blink 1s steps(2,end) infinite}
 .hero-scroll-hint{left:max(48px,calc((100vw - 1235px)/2))}
 
@@ -25,6 +27,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v1002-acid)!importa
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 @media(max-width:991.98px){
+ #navbar{top:84px;right:20px}
  #home-section.hero{min-height:680px}
  .v128-hero .container{width:calc(100% - 64px)}
  .v128-hero .one-forth{width:62%!important}
