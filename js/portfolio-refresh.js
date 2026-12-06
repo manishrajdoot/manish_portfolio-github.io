@@ -3,37 +3,18 @@
   const roleNode = document.getElementById('typing-animation');
   const roles = ['Data Analyst', 'YouTuber', 'Statistician'];
 
-  if (roleNode && !reducedMotion) {
-    let role = 0;
-    let count = 0;
-    let removing = false;
-    let timer = 0;
-    const tick = () => {
-      const current = roles[role];
-      roleNode.textContent = current.slice(0, count);
-      if (!removing && count < current.length) {
-        count += 1;
-        timer = window.setTimeout(tick, 82);
-      } else if (!removing) {
-        removing = true;
-        timer = window.setTimeout(tick, 1450);
-      } else if (count > 0) {
-        count -= 1;
-        timer = window.setTimeout(tick, 38);
-      } else {
-        removing = false;
-        role = (role + 1) % roles.length;
-        timer = window.setTimeout(tick, 240);
-      }
-    };
-    tick();
-    window.addEventListener('pagehide', () => window.clearTimeout(timer), { once: true });
-  } else if (roleNode) {
+  if (roleNode) {
+    // Keep the hero stable and readable while the page loads and across screenshots.
     roleNode.textContent = roles[0];
+    roleNode.setAttribute('aria-label', roles.join(', '));
   }
 
   const hero = document.querySelector('#home-section');
   if (hero) {
+    hero.querySelectorAll('[data-scrollax],.ftco-animate').forEach((node) => {
+      node.removeAttribute('data-scrollax');
+      node.classList.remove('ftco-animate');
+    });
     const hint = document.createElement('a');
     hint.className = 'hero-scroll-hint';
     hint.href = '#about-section';

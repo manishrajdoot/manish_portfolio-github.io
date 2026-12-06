@@ -1,0 +1,65 @@
+/* Portfolio 100.2.0 — stable hero geometry, readable mobile composition, and accessible motion. */
+:root{--v1002-ink:#111217;--v1002-acid:#e8ff61;--v1002-coral:#ff725e}
+
+/* The template's Waypoints/Scrollax entrance effects caused hidden or doubled hero copy. */
+#home-section .ftco-animate{opacity:1!important;visibility:visible!important;animation:none!important;transform:none!important}
+#home-section.hero:after{content:"100.2.0  /  MANISH RAJDOOT"}
+#home-section.hero{height:min(900px,100svh);min-height:700px;padding-top:82px}
+.v128-hero,.v128-hero>.slider-item{height:100%;min-height:0}
+.v128-hero .container{width:min(1240px,calc(100% - 96px));height:100%}
+.v128-hero .slider-text{display:block!important;height:100%;min-height:0;position:relative;transform:none!important}
+.v128-hero .one-forth{position:absolute!important;left:0;top:50%;z-index:3;width:58%!important;max-width:700px;min-height:0!important;padding:0!important;transform:translateY(-50%)!important;align-items:flex-start!important}
+.v128-hero .one-third{right:1%!important;bottom:0!important;top:auto!important;z-index:1;width:39%!important;height:min(78vh,720px)!important;min-height:0!important;opacity:1;transform:none!important;animation:none!important}
+.v128-hero .text{width:100%;max-width:700px;animation:none!important;transform:none!important;opacity:1!important}
+.v128-hero .subheading{flex-wrap:wrap;row-gap:8px}
+.v128-hero h1{max-width:710px;margin:26px 0 20px;font-size:clamp(72px,9vw,128px);line-height:.86;letter-spacing:-.09em;overflow-wrap:normal}
+.v128-hero h1>span{display:inline}
+.v128-hero h1 br{display:block}
+.v128-hero h2{max-width:440px}
+.v128-hero #typing-animation{min-height:24px;animation:none!important}
+.v128-hero #typing-animation:after{animation:v12blink 1s steps(2,end) infinite}
+.hero-scroll-hint{left:max(48px,calc((100vw - 1235px)/2))}
+
+/* Predictable focus and motion behavior across the entire single-page portfolio. */
+a:focus-visible,button:focus-visible{outline:2px solid var(--v1002-acid)!important;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+@media(max-width:991.98px){
+ #home-section.hero{min-height:680px}
+ .v128-hero .container{width:calc(100% - 64px)}
+ .v128-hero .one-forth{width:62%!important}
+ .v128-hero .one-third{right:-1%!important;width:43%!important;height:min(70vh,650px)!important}
+ .v128-hero h1{font-size:clamp(68px,10vw,102px)}
+}
+
+@media(max-width:575.98px){
+ #home-section.hero{height:auto;min-height:0;padding:64px 0 0;overflow:hidden}
+ #home-section.hero:after{right:10px;top:auto;bottom:95px;font-size:7px}
+ .v128-hero,.v128-hero>.slider-item{height:auto;min-height:0}
+ .v128-hero .container{width:calc(100% - 40px);height:auto}
+ .v128-hero .slider-text{height:auto;min-height:0;padding:47px 0 0}
+ .v128-hero .one-forth{position:relative!important;left:auto;top:auto;width:100%!important;max-width:none;transform:none!important}
+ .v128-hero .text{position:relative;z-index:3;max-width:100%;padding-bottom:280px}
+ .v128-hero .subheading{max-width:100%;gap:7px;font-size:8px;letter-spacing:.12em}
+ .version-stamp{padding:5px 7px;font-size:7px}
+ .v128-hero h1{max-width:100%;margin:24px 0 16px;font-size:clamp(58px,14.5vw,78px);line-height:.88;letter-spacing:-.085em}
+ .v128-hero h1>span{display:inline}
+ .v128-hero h2{position:relative;z-index:3;max-width:270px;margin:12px 0;font-size:16px}
+ .v128-hero #typing-animation{position:relative;z-index:3;font-size:11px;min-height:21px}
+ .v128-hero .text>br{display:none}
+ .v128-hero .text>p{position:relative;z-index:3;gap:8px;margin-top:17px}
+ .v128-hero .btn{min-height:43px;padding:10px 12px!important;font-size:8px}
+ .v128-hero .one-third{right:-4%!important;bottom:15px!important;top:auto!important;width:64%!important;height:270px!important;min-height:0!important;opacity:.22;border-radius:48% 48% 0 0}
+ .v128-hero .one-third:before{inset:-5% -5% 4%}
+ .v128-hero .one-third>.overlay{background:linear-gradient(90deg,var(--v1002-ink) 0%,rgba(17,18,23,.42) 64%,transparent 100%),linear-gradient(0deg,var(--v1002-ink) 0%,transparent 38%)}
+ .v128-hero .one-third:after{right:4px;top:38%;font-size:7px}
+ .hero-scroll-hint{left:20px;bottom:17px}
+ #navbar{top:74px;right:14px}
+}
+@media(max-width:360px){
+ .v128-hero .container{width:calc(100% - 32px)}
+ .v128-hero .text{padding-bottom:260px}
+ .v128-hero h1{font-size:56px}
+ .v128-hero .one-third{height:245px!important}
+ .brand-name{font-size:7px}
+}
